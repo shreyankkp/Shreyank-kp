@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Professional résumé of Shreyank K P, MBA student.">
+  <title>Shreyank K P | Professional Résumé</title>
+  <style>
+    :root {
+      --ink: #17243a;
+      --muted: #5c6879;
+      --accent: #176b67;
+      --accent-light: #eaf4f2;
+      --line: #dce3e9;
+      --paper: #ffffff;
+      --canvas: #eef2f5;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px;
+      background: var(--canvas);
+      color: var(--ink);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+    .toolbar {
+      width: min(900px, 100%);
+      margin: 0 auto 14px;
+      display: flex;
+      justify-content: flex-end;
+    }
+    .print-button {
+      border: 0;
+      border-radius: 7px;
+      padding: 11px 17px;
+      background: var(--accent);
+      color: #fff;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .print-button:hover { background: #105450; }
+    .resume {
+      width: min(900px, 100%);
+      margin: 0 auto;
+      padding: 48px 56px;
+      background: var(--paper);
+      box-shadow: 0 12px 36px rgba(25, 42, 60, .10);
+      border-top: 6px solid var(--accent);
+    }
+    header {
+      padding-bottom: 25px;
+      border-bottom: 1px solid var(--line);
+    }
+    h1 {
+      margin: 0;
+      color: var(--ink);
+      font-size: clamp(30px, 5vw, 39px);
+      line-height: 1.15;
+      letter-spacing: .3px;
+    }
+    .role {
+      margin: 9px 0 12px;
+      color: var(--accent);
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 1.1px;
+      text-transform: uppercase;
+    }
+    .contact {
+      margin: 0;
+      color: var(--muted);
+      overflow-wrap: anywhere;
+    }
+    .contact a { color: var(--accent); text-decoration: none; }
+    section { margin-top: 27px; }
+    h2 {
+      margin: 0 0 13px;
+      padding-bottom: 7px;
+      border-bottom: 2px solid var(--accent-light);
+      color: var(--accent);
+      font-size: 15px;
+      letter-spacing: 1.1px;
+      text-transform: uppercase;
+    }
+    p { margin: 0; }
+    .competency-group { margin: 0 0 10px; }
+    .competency-group:last-child { margin-bottom: 0; }
+    .competency-group strong { color: var(--ink); }
+    .education-list, .cert-list, .plain-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .education-list li {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 12px;
+      padding: 9px 0;
+      border-bottom: 1px solid #edf0f3;
+    }
+    .education-list li:last-child { border-bottom: 0; }
+    .qualification { font-weight: 700; }
+    .institution { display: block; color: var(--muted); font-size: 14px; }
+    .result {
+      color: var(--accent);
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .cert-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 9px 24px;
+    }
+    .cert-list li::before {
+      content: "•";
+      margin-right: 9px;
+      color: var(--accent);
+      font-weight: 700;
+    }
+    .activity-title { font-weight: 700; }
+    .plain-list { padding-left: 19px; list-style: disc; }
+    .plain-list li { padding: 2px 0; }
+    .tag-line { color: var(--muted); }
+    footer {
+      margin-top: 30px;
+      padding-top: 13px;
+      border-top: 1px solid var(--line);
+      color: #87919d;
+      font-size: 12px;
+      text-align: center;
+    }
+    @media (max-width: 620px) {
+      body { padding: 14px 8px; font-size: 14px; }
+      .resume { padding: 30px 22px; }
+      .education-list li { grid-template-columns: 1fr; gap: 2px; }
+      .result { white-space: normal; }
+      .cert-list { grid-template-columns: 1fr; }
+      .toolbar { padding: 0 2px; }
+    }
+    @media print {
+      @page { size: A4; margin: 14mm; }
+      body { padding: 0; background: #fff; font-size: 10.5pt; }
+      .toolbar { display: none !important; }
+      .resume {
+        width: 100%;
+        max-width: none;
+        margin: 0;
+        padding: 0;
+        border-top: 4px solid var(--accent);
+        box-shadow: none;
+      }
+      section { margin-top: 19px; break-inside: avoid; }
+      header { padding-bottom: 18px; }
+      h1 { font-size: 27pt; }
+      a { color: inherit !important; text-decoration: none; }
+      footer { margin-top: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <button class="print-button" type="button" onclick="window.print()">Print / Save as PDF</button>
+  </div>
+
+  <main class="resume">
+    <header>
+      <h1>Shreyank K P</h1>
+      <p class="role">MBA Student | Management &amp; Leadership Professional</p>
+      <p class="contact">
+        Email: <a href="mailto:shreyankkps@gmail.com">shreyankkps@gmail.com</a>
+      </p>
+    </header>
+
+    <section aria-labelledby="summary-heading">
+      <h2 id="summary-heading">Professional Summary</h2>
+      <p>
+        Motivated and enthusiastic MBA student with a strong foundation in management,
+        leadership, communication, analytical thinking, problem-solving, teamwork, and
+        adaptability. Seeking a challenging opportunity in a reputable organization where
+        I can apply management knowledge, contribute effectively to organizational growth,
+        and develop professionally.
+      </p>
+    </section>
+
+    <section aria-labelledby="competencies-heading">
+      <h2 id="competencies-heading">Core Competencies &amp; Technical Skills</h2>
+      <p class="competency-group"><strong>Management &amp; Leadership:</strong> Team Management, Interpersonal Skills, Time Management, Adaptability</p>
+      <p class="competency-group"><strong>Core Competencies:</strong> Analytical Thinking, Problem-Solving, Teamwork &amp; Collaboration, Quick Learning</p>
+      <p class="competency-group"><strong>Technical Skills:</strong> Tally ERP, MS Office, Internet Applications, Basic Computer Knowledge</p>
+    </section>
+
+    <section aria-labelledby="education-heading">
+      <h2 id="education-heading">Education</h2>
+      <ul class="education-list">
+        <li>
+          <div><span class="qualification">Master of Business Administration (MBA)</span><span class="institution">Visvesvaraya Technological University (VTU)</span></div>
+          <span class="result">Pursuing</span>
+        </li>
+        <li>
+          <div><span class="qualification">Bachelor of Commerce (B.Com)</span><span class="institution">Kuvempu University</span></div>
+          <span class="result">Completed</span>
+        </li>
+        <li>
+          <div><span class="qualification">Pre-University Course (PUC)</span><span class="institution">ARS PU College, Hariharpura</span></div>
+          <span class="result">77%</span>
+        </li>
+        <li>
+          <div><span class="qualification">SSLC</span><span class="institution">State Board</span></div>
+          <span class="result">71%</span>
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="certifications-heading">
+      <h2 id="certifications-heading">Certifications</h2>
+      <ul class="cert-list">
+        <li>Soft Skills Certification</li>
+        <li>NPTEL Course Certification</li>
+        <li>Tally Certification</li>
+        <li>Computer Basics Certification</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="activities-heading">
+      <h2 id="activities-heading">Extracurricular Activities &amp; Leadership</h2>
+      <p class="activity-title">Kho-Kho Player (Team Sports)</p>
+      <ul class="plain-list">
+        <li>Active participant in Kho-Kho tournaments and team-based sporting events.</li>
+        <li>Cultivated teamwork, discipline, strategic coordination, and on-field leadership.</li>
+        <li>Demonstrated consistent team spirit, dedication, and professional commitment.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="additional-heading">
+      <h2 id="additional-heading">Additional Information</h2>
+      <p class="competency-group"><strong>Languages:</strong> Kannada (Native), English (Fluent), Hindi (Proficient)</p>
+      <p><strong>Personal Strengths:</strong> <span class="tag-line">Positive Attitude, Self-Motivated, Disciplined</span></p>
+    </section>
+
+    <footer>Professional Résumé</footer>
+  </main>
+</body>
+</html>
